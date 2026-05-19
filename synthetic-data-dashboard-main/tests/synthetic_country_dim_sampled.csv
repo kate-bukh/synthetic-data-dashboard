@@ -1,0 +1,1001 @@
+countrycode,countryname,region,risk_rating
+ID,Indonesia,Asia,Medium
+MA,Morocco,Africa,Medium
+RS,Serbia,Eastern Europe,Medium
+AT,Austria,Western Europe,Low
+AR,Argentina,South America,Medium
+CN,China,Asia,Medium
+SY,Syria,Middle East,High
+NO,Norway,Western Europe,Low
+ID,Indonesia,Asia,Medium
+IL,Israel,Middle East,Medium
+DK,Denmark,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+ES,Spain,Western Europe,Low
+ES,Spain,Western Europe,Low
+HU,Hungary,Eastern Europe,Low
+GH,Ghana,Africa,Medium
+MY,Malaysia,Asia,Medium
+PH,Philippines,Asia,Medium
+HU,Hungary,Eastern Europe,Low
+PL,Poland,Eastern Europe,Low
+FI,Finland,Western Europe,Low
+GH,Ghana,Africa,Medium
+UA,Ukraine,Eastern Europe,Medium
+HU,Hungary,Eastern Europe,Low
+CL,Chile,South America,Low
+CA,Canada,North America,Low
+VN,Vietnam,Asia,Medium
+UA,Ukraine,Eastern Europe,Medium
+NZ,New Zealand,Oceania,Low
+IQ,Iraq,Middle East,High
+NO,Norway,Western Europe,Low
+KR,South Korea,Asia,Low
+IT,Italy,Western Europe,Low
+IL,Israel,Middle East,Medium
+FI,Finland,Western Europe,Low
+SY,Syria,Middle East,High
+CL,Chile,South America,Low
+RO,Romania,Eastern Europe,Medium
+ZA,South Africa,Africa,Medium
+SK,Slovakia,Eastern Europe,Low
+TR,Turkey,Middle East,Medium
+AU,Australia,Oceania,Low
+BD,Bangladesh,Asia,Medium
+NZ,New Zealand,Oceania,Low
+HR,Croatia,Eastern Europe,Low
+IQ,Iraq,Middle East,High
+CH,Switzerland,Western Europe,Low
+AT,Austria,Western Europe,Low
+AF,Afghanistan,Middle East,High
+AF,Afghanistan,Middle East,High
+VE,Venezuela,South America,High
+AF,Afghanistan,Middle East,High
+KE,Kenya,Africa,Medium
+CL,Chile,South America,Low
+TZ,Tanzania,Africa,Medium
+MA,Morocco,Africa,Medium
+NZ,New Zealand,Oceania,Low
+SA,Saudi Arabia,Middle East,Medium
+PL,Poland,Eastern Europe,Low
+TH,Thailand,Asia,Medium
+KE,Kenya,Africa,Medium
+RU,Russia,Eastern Europe,High
+NO,Norway,Western Europe,Low
+BR,Brazil,South America,Medium
+ID,Indonesia,Asia,Medium
+IE,Ireland,Western Europe,Low
+FR,France,Western Europe,Low
+RO,Romania,Eastern Europe,Medium
+IQ,Iraq,Middle East,High
+BE,Belgium,Western Europe,Low
+EG,Egypt,Africa,Medium
+IL,Israel,Middle East,Medium
+BR,Brazil,South America,Medium
+BG,Bulgaria,Eastern Europe,Medium
+GH,Ghana,Africa,Medium
+UA,Ukraine,Eastern Europe,Medium
+SE,Sweden,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+VE,Venezuela,South America,High
+IQ,Iraq,Middle East,High
+RU,Russia,Eastern Europe,High
+CL,Chile,South America,Low
+SY,Syria,Middle East,High
+CN,China,Asia,Medium
+VE,Venezuela,South America,High
+SG,Singapore,Asia,Low
+BE,Belgium,Western Europe,Low
+PT,Portugal,Western Europe,Low
+MY,Malaysia,Asia,Medium
+EG,Egypt,Africa,Medium
+PH,Philippines,Asia,Medium
+FR,France,Western Europe,Low
+UA,Ukraine,Eastern Europe,Medium
+AF,Afghanistan,Middle East,High
+US,United States,North America,Low
+ET,Ethiopia,Africa,High
+BD,Bangladesh,Asia,Medium
+FR,France,Western Europe,Low
+ET,Ethiopia,Africa,High
+RS,Serbia,Eastern Europe,Medium
+AU,Australia,Oceania,Low
+IE,Ireland,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+CL,Chile,South America,Low
+IN,India,Asia,Medium
+NG,Nigeria,Africa,High
+AF,Afghanistan,Middle East,High
+MY,Malaysia,Asia,Medium
+BE,Belgium,Western Europe,Low
+MX,Mexico,North America,Medium
+EC,Ecuador,South America,Medium
+AT,Austria,Western Europe,Low
+CN,China,Asia,Medium
+BE,Belgium,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+IQ,Iraq,Middle East,High
+SA,Saudi Arabia,Middle East,Medium
+AF,Afghanistan,Middle East,High
+PH,Philippines,Asia,Medium
+NO,Norway,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+CO,Colombia,South America,Medium
+IE,Ireland,Western Europe,Low
+VE,Venezuela,South America,High
+GH,Ghana,Africa,Medium
+HU,Hungary,Eastern Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+RO,Romania,Eastern Europe,Medium
+IQ,Iraq,Middle East,High
+IQ,Iraq,Middle East,High
+IQ,Iraq,Middle East,High
+CO,Colombia,South America,Medium
+PK,Pakistan,Asia,High
+RS,Serbia,Eastern Europe,Medium
+AT,Austria,Western Europe,Low
+CO,Colombia,South America,Medium
+DE,Germany,Western Europe,Low
+RO,Romania,Eastern Europe,Medium
+RU,Russia,Eastern Europe,High
+BR,Brazil,South America,Medium
+HU,Hungary,Eastern Europe,Low
+DE,Germany,Western Europe,Low
+CL,Chile,South America,Low
+CN,China,Asia,Medium
+HU,Hungary,Eastern Europe,Low
+AU,Australia,Oceania,Low
+ES,Spain,Western Europe,Low
+KE,Kenya,Africa,Medium
+PT,Portugal,Western Europe,Low
+CN,China,Asia,Medium
+SG,Singapore,Asia,Low
+SG,Singapore,Asia,Low
+KR,South Korea,Asia,Low
+TR,Turkey,Middle East,Medium
+GB,United Kingdom,Western Europe,Low
+BD,Bangladesh,Asia,Medium
+ID,Indonesia,Asia,Medium
+IL,Israel,Middle East,Medium
+PK,Pakistan,Asia,High
+HR,Croatia,Eastern Europe,Low
+RU,Russia,Eastern Europe,High
+BR,Brazil,South America,Medium
+CN,China,Asia,Medium
+IT,Italy,Western Europe,Low
+IN,India,Asia,Medium
+KR,South Korea,Asia,Low
+EC,Ecuador,South America,Medium
+TZ,Tanzania,Africa,Medium
+CZ,Czech Republic,Eastern Europe,Low
+AF,Afghanistan,Middle East,High
+HU,Hungary,Eastern Europe,Low
+TH,Thailand,Asia,Medium
+SG,Singapore,Asia,Low
+CL,Chile,South America,Low
+PH,Philippines,Asia,Medium
+FI,Finland,Western Europe,Low
+SK,Slovakia,Eastern Europe,Low
+SG,Singapore,Asia,Low
+DE,Germany,Western Europe,Low
+SG,Singapore,Asia,Low
+TH,Thailand,Asia,Medium
+VE,Venezuela,South America,High
+BE,Belgium,Western Europe,Low
+PL,Poland,Eastern Europe,Low
+DE,Germany,Western Europe,Low
+GB,United Kingdom,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+TZ,Tanzania,Africa,Medium
+AU,Australia,Oceania,Low
+BE,Belgium,Western Europe,Low
+ID,Indonesia,Asia,Medium
+SK,Slovakia,Eastern Europe,Low
+BR,Brazil,South America,Medium
+AT,Austria,Western Europe,Low
+AT,Austria,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+BD,Bangladesh,Asia,Medium
+IQ,Iraq,Middle East,High
+NL,Netherlands,Western Europe,Low
+KE,Kenya,Africa,Medium
+AU,Australia,Oceania,Low
+JP,Japan,Asia,Low
+ID,Indonesia,Asia,Medium
+ZA,South Africa,Africa,Medium
+MA,Morocco,Africa,Medium
+SY,Syria,Middle East,High
+JP,Japan,Asia,Low
+FR,France,Western Europe,Low
+CA,Canada,North America,Low
+TH,Thailand,Asia,Medium
+CZ,Czech Republic,Eastern Europe,Low
+ID,Indonesia,Asia,Medium
+CO,Colombia,South America,Medium
+AT,Austria,Western Europe,Low
+AR,Argentina,South America,Medium
+RS,Serbia,Eastern Europe,Medium
+MY,Malaysia,Asia,Medium
+NL,Netherlands,Western Europe,Low
+JP,Japan,Asia,Low
+RU,Russia,Eastern Europe,High
+TR,Turkey,Middle East,Medium
+KE,Kenya,Africa,Medium
+FI,Finland,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+UA,Ukraine,Eastern Europe,Medium
+BD,Bangladesh,Asia,Medium
+CO,Colombia,South America,Medium
+AF,Afghanistan,Middle East,High
+SA,Saudi Arabia,Middle East,Medium
+GH,Ghana,Africa,Medium
+US,United States,North America,Low
+HR,Croatia,Eastern Europe,Low
+HR,Croatia,Eastern Europe,Low
+CL,Chile,South America,Low
+CL,Chile,South America,Low
+SE,Sweden,Western Europe,Low
+CA,Canada,North America,Low
+AF,Afghanistan,Middle East,High
+ES,Spain,Western Europe,Low
+NZ,New Zealand,Oceania,Low
+IL,Israel,Middle East,Medium
+TZ,Tanzania,Africa,Medium
+HR,Croatia,Eastern Europe,Low
+RO,Romania,Eastern Europe,Medium
+ID,Indonesia,Asia,Medium
+AF,Afghanistan,Middle East,High
+KR,South Korea,Asia,Low
+DE,Germany,Western Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+SK,Slovakia,Eastern Europe,Low
+AF,Afghanistan,Middle East,High
+SA,Saudi Arabia,Middle East,Medium
+MA,Morocco,Africa,Medium
+NL,Netherlands,Western Europe,Low
+PK,Pakistan,Asia,High
+PL,Poland,Eastern Europe,Low
+ID,Indonesia,Asia,Medium
+US,United States,North America,Low
+CN,China,Asia,Medium
+SK,Slovakia,Eastern Europe,Low
+BR,Brazil,South America,Medium
+AF,Afghanistan,Middle East,High
+TH,Thailand,Asia,Medium
+KR,South Korea,Asia,Low
+KE,Kenya,Africa,Medium
+BD,Bangladesh,Asia,Medium
+CL,Chile,South America,Low
+HU,Hungary,Eastern Europe,Low
+AT,Austria,Western Europe,Low
+TR,Turkey,Middle East,Medium
+ET,Ethiopia,Africa,High
+JP,Japan,Asia,Low
+JP,Japan,Asia,Low
+HU,Hungary,Eastern Europe,Low
+PK,Pakistan,Asia,High
+MA,Morocco,Africa,Medium
+ZA,South Africa,Africa,Medium
+AF,Afghanistan,Middle East,High
+ZA,South Africa,Africa,Medium
+IL,Israel,Middle East,Medium
+MA,Morocco,Africa,Medium
+IT,Italy,Western Europe,Low
+AF,Afghanistan,Middle East,High
+ID,Indonesia,Asia,Medium
+UA,Ukraine,Eastern Europe,Medium
+PL,Poland,Eastern Europe,Low
+ZA,South Africa,Africa,Medium
+TH,Thailand,Asia,Medium
+ZA,South Africa,Africa,Medium
+AE,United Arab Emirates,Middle East,Low
+PT,Portugal,Western Europe,Low
+TR,Turkey,Middle East,Medium
+ZA,South Africa,Africa,Medium
+UA,Ukraine,Eastern Europe,Medium
+UA,Ukraine,Eastern Europe,Medium
+HR,Croatia,Eastern Europe,Low
+ET,Ethiopia,Africa,High
+CZ,Czech Republic,Eastern Europe,Low
+TH,Thailand,Asia,Medium
+JP,Japan,Asia,Low
+KR,South Korea,Asia,Low
+DE,Germany,Western Europe,Low
+DK,Denmark,Western Europe,Low
+AF,Afghanistan,Middle East,High
+UA,Ukraine,Eastern Europe,Medium
+GH,Ghana,Africa,Medium
+CL,Chile,South America,Low
+BG,Bulgaria,Eastern Europe,Medium
+JP,Japan,Asia,Low
+US,United States,North America,Low
+JP,Japan,Asia,Low
+TZ,Tanzania,Africa,Medium
+FR,France,Western Europe,Low
+TZ,Tanzania,Africa,Medium
+ES,Spain,Western Europe,Low
+AE,United Arab Emirates,Middle East,Low
+TR,Turkey,Middle East,Medium
+PT,Portugal,Western Europe,Low
+AU,Australia,Oceania,Low
+VN,Vietnam,Asia,Medium
+HU,Hungary,Eastern Europe,Low
+GB,United Kingdom,Western Europe,Low
+MA,Morocco,Africa,Medium
+IN,India,Asia,Medium
+US,United States,North America,Low
+FI,Finland,Western Europe,Low
+ES,Spain,Western Europe,Low
+AU,Australia,Oceania,Low
+EC,Ecuador,South America,Medium
+CH,Switzerland,Western Europe,Low
+KR,South Korea,Asia,Low
+BR,Brazil,South America,Medium
+IQ,Iraq,Middle East,High
+TR,Turkey,Middle East,Medium
+US,United States,North America,Low
+CH,Switzerland,Western Europe,Low
+RS,Serbia,Eastern Europe,Medium
+PL,Poland,Eastern Europe,Low
+SE,Sweden,Western Europe,Low
+IQ,Iraq,Middle East,High
+TR,Turkey,Middle East,Medium
+MY,Malaysia,Asia,Medium
+DK,Denmark,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+PL,Poland,Eastern Europe,Low
+AU,Australia,Oceania,Low
+DK,Denmark,Western Europe,Low
+SE,Sweden,Western Europe,Low
+JP,Japan,Asia,Low
+RU,Russia,Eastern Europe,High
+MA,Morocco,Africa,Medium
+PK,Pakistan,Asia,High
+KR,South Korea,Asia,Low
+PH,Philippines,Asia,Medium
+NZ,New Zealand,Oceania,Low
+ID,Indonesia,Asia,Medium
+IE,Ireland,Western Europe,Low
+PH,Philippines,Asia,Medium
+DE,Germany,Western Europe,Low
+ES,Spain,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+RO,Romania,Eastern Europe,Medium
+EG,Egypt,Africa,Medium
+CZ,Czech Republic,Eastern Europe,Low
+MX,Mexico,North America,Medium
+CA,Canada,North America,Low
+BD,Bangladesh,Asia,Medium
+SG,Singapore,Asia,Low
+RU,Russia,Eastern Europe,High
+IQ,Iraq,Middle East,High
+CH,Switzerland,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+EC,Ecuador,South America,Medium
+SA,Saudi Arabia,Middle East,Medium
+MA,Morocco,Africa,Medium
+IQ,Iraq,Middle East,High
+ZA,South Africa,Africa,Medium
+UA,Ukraine,Eastern Europe,Medium
+DE,Germany,Western Europe,Low
+EC,Ecuador,South America,Medium
+AF,Afghanistan,Middle East,High
+IT,Italy,Western Europe,Low
+GB,United Kingdom,Western Europe,Low
+TH,Thailand,Asia,Medium
+JP,Japan,Asia,Low
+TR,Turkey,Middle East,Medium
+TZ,Tanzania,Africa,Medium
+BR,Brazil,South America,Medium
+PK,Pakistan,Asia,High
+SG,Singapore,Asia,Low
+DK,Denmark,Western Europe,Low
+EC,Ecuador,South America,Medium
+CH,Switzerland,Western Europe,Low
+PL,Poland,Eastern Europe,Low
+SE,Sweden,Western Europe,Low
+HU,Hungary,Eastern Europe,Low
+ET,Ethiopia,Africa,High
+AE,United Arab Emirates,Middle East,Low
+KR,South Korea,Asia,Low
+HU,Hungary,Eastern Europe,Low
+MA,Morocco,Africa,Medium
+ES,Spain,Western Europe,Low
+ZA,South Africa,Africa,Medium
+CN,China,Asia,Medium
+MY,Malaysia,Asia,Medium
+VN,Vietnam,Asia,Medium
+PH,Philippines,Asia,Medium
+SE,Sweden,Western Europe,Low
+AF,Afghanistan,Middle East,High
+SG,Singapore,Asia,Low
+EC,Ecuador,South America,Medium
+AF,Afghanistan,Middle East,High
+RO,Romania,Eastern Europe,Medium
+SG,Singapore,Asia,Low
+RO,Romania,Eastern Europe,Medium
+RS,Serbia,Eastern Europe,Medium
+IE,Ireland,Western Europe,Low
+NZ,New Zealand,Oceania,Low
+PE,Peru,South America,Medium
+IE,Ireland,Western Europe,Low
+UA,Ukraine,Eastern Europe,Medium
+ET,Ethiopia,Africa,High
+SG,Singapore,Asia,Low
+CH,Switzerland,Western Europe,Low
+SY,Syria,Middle East,High
+PK,Pakistan,Asia,High
+MY,Malaysia,Asia,Medium
+KR,South Korea,Asia,Low
+FR,France,Western Europe,Low
+KR,South Korea,Asia,Low
+BE,Belgium,Western Europe,Low
+NO,Norway,Western Europe,Low
+EC,Ecuador,South America,Medium
+SE,Sweden,Western Europe,Low
+AE,United Arab Emirates,Middle East,Low
+NZ,New Zealand,Oceania,Low
+CN,China,Asia,Medium
+RU,Russia,Eastern Europe,High
+PL,Poland,Eastern Europe,Low
+PT,Portugal,Western Europe,Low
+NZ,New Zealand,Oceania,Low
+KR,South Korea,Asia,Low
+EC,Ecuador,South America,Medium
+IT,Italy,Western Europe,Low
+TR,Turkey,Middle East,Medium
+KE,Kenya,Africa,Medium
+FI,Finland,Western Europe,Low
+TZ,Tanzania,Africa,Medium
+FI,Finland,Western Europe,Low
+PE,Peru,South America,Medium
+CA,Canada,North America,Low
+VN,Vietnam,Asia,Medium
+VN,Vietnam,Asia,Medium
+CO,Colombia,South America,Medium
+KE,Kenya,Africa,Medium
+ET,Ethiopia,Africa,High
+CN,China,Asia,Medium
+SK,Slovakia,Eastern Europe,Low
+SK,Slovakia,Eastern Europe,Low
+IN,India,Asia,Medium
+NO,Norway,Western Europe,Low
+CA,Canada,North America,Low
+KR,South Korea,Asia,Low
+HR,Croatia,Eastern Europe,Low
+VE,Venezuela,South America,High
+NZ,New Zealand,Oceania,Low
+KR,South Korea,Asia,Low
+GB,United Kingdom,Western Europe,Low
+IQ,Iraq,Middle East,High
+SY,Syria,Middle East,High
+EC,Ecuador,South America,Medium
+DK,Denmark,Western Europe,Low
+FR,France,Western Europe,Low
+SG,Singapore,Asia,Low
+NZ,New Zealand,Oceania,Low
+ZA,South Africa,Africa,Medium
+NZ,New Zealand,Oceania,Low
+PT,Portugal,Western Europe,Low
+CL,Chile,South America,Low
+HR,Croatia,Eastern Europe,Low
+CA,Canada,North America,Low
+RS,Serbia,Eastern Europe,Medium
+PE,Peru,South America,Medium
+GH,Ghana,Africa,Medium
+US,United States,North America,Low
+SG,Singapore,Asia,Low
+IQ,Iraq,Middle East,High
+PK,Pakistan,Asia,High
+TH,Thailand,Asia,Medium
+HU,Hungary,Eastern Europe,Low
+RS,Serbia,Eastern Europe,Medium
+ZA,South Africa,Africa,Medium
+PE,Peru,South America,Medium
+GH,Ghana,Africa,Medium
+MX,Mexico,North America,Medium
+SG,Singapore,Asia,Low
+IQ,Iraq,Middle East,High
+KR,South Korea,Asia,Low
+MA,Morocco,Africa,Medium
+AU,Australia,Oceania,Low
+SY,Syria,Middle East,High
+NO,Norway,Western Europe,Low
+JP,Japan,Asia,Low
+CZ,Czech Republic,Eastern Europe,Low
+KR,South Korea,Asia,Low
+NZ,New Zealand,Oceania,Low
+PL,Poland,Eastern Europe,Low
+NZ,New Zealand,Oceania,Low
+IE,Ireland,Western Europe,Low
+RO,Romania,Eastern Europe,Medium
+BD,Bangladesh,Asia,Medium
+MX,Mexico,North America,Medium
+ET,Ethiopia,Africa,High
+IL,Israel,Middle East,Medium
+PL,Poland,Eastern Europe,Low
+PH,Philippines,Asia,Medium
+PE,Peru,South America,Medium
+HU,Hungary,Eastern Europe,Low
+EG,Egypt,Africa,Medium
+JP,Japan,Asia,Low
+VE,Venezuela,South America,High
+FI,Finland,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+UA,Ukraine,Eastern Europe,Medium
+AU,Australia,Oceania,Low
+SK,Slovakia,Eastern Europe,Low
+BD,Bangladesh,Asia,Medium
+UA,Ukraine,Eastern Europe,Medium
+BG,Bulgaria,Eastern Europe,Medium
+PT,Portugal,Western Europe,Low
+PH,Philippines,Asia,Medium
+KR,South Korea,Asia,Low
+BR,Brazil,South America,Medium
+AR,Argentina,South America,Medium
+ET,Ethiopia,Africa,High
+EC,Ecuador,South America,Medium
+ID,Indonesia,Asia,Medium
+RS,Serbia,Eastern Europe,Medium
+BD,Bangladesh,Asia,Medium
+TZ,Tanzania,Africa,Medium
+BG,Bulgaria,Eastern Europe,Medium
+SG,Singapore,Asia,Low
+EG,Egypt,Africa,Medium
+RO,Romania,Eastern Europe,Medium
+HU,Hungary,Eastern Europe,Low
+NL,Netherlands,Western Europe,Low
+IQ,Iraq,Middle East,High
+IL,Israel,Middle East,Medium
+RU,Russia,Eastern Europe,High
+SA,Saudi Arabia,Middle East,Medium
+MY,Malaysia,Asia,Medium
+CO,Colombia,South America,Medium
+SE,Sweden,Western Europe,Low
+DE,Germany,Western Europe,Low
+CN,China,Asia,Medium
+NZ,New Zealand,Oceania,Low
+PE,Peru,South America,Medium
+CH,Switzerland,Western Europe,Low
+BE,Belgium,Western Europe,Low
+IT,Italy,Western Europe,Low
+KE,Kenya,Africa,Medium
+CZ,Czech Republic,Eastern Europe,Low
+AT,Austria,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+IN,India,Asia,Medium
+UA,Ukraine,Eastern Europe,Medium
+JP,Japan,Asia,Low
+CZ,Czech Republic,Eastern Europe,Low
+AU,Australia,Oceania,Low
+FI,Finland,Western Europe,Low
+KE,Kenya,Africa,Medium
+RO,Romania,Eastern Europe,Medium
+IL,Israel,Middle East,Medium
+AU,Australia,Oceania,Low
+AF,Afghanistan,Middle East,High
+SY,Syria,Middle East,High
+FI,Finland,Western Europe,Low
+IL,Israel,Middle East,Medium
+IL,Israel,Middle East,Medium
+FI,Finland,Western Europe,Low
+ZA,South Africa,Africa,Medium
+MA,Morocco,Africa,Medium
+BD,Bangladesh,Asia,Medium
+US,United States,North America,Low
+AT,Austria,Western Europe,Low
+ET,Ethiopia,Africa,High
+AR,Argentina,South America,Medium
+IQ,Iraq,Middle East,High
+TH,Thailand,Asia,Medium
+KR,South Korea,Asia,Low
+CN,China,Asia,Medium
+GH,Ghana,Africa,Medium
+IQ,Iraq,Middle East,High
+CL,Chile,South America,Low
+CL,Chile,South America,Low
+GB,United Kingdom,Western Europe,Low
+ID,Indonesia,Asia,Medium
+FR,France,Western Europe,Low
+US,United States,North America,Low
+CO,Colombia,South America,Medium
+JP,Japan,Asia,Low
+MA,Morocco,Africa,Medium
+CA,Canada,North America,Low
+VE,Venezuela,South America,High
+SG,Singapore,Asia,Low
+TZ,Tanzania,Africa,Medium
+PH,Philippines,Asia,Medium
+MA,Morocco,Africa,Medium
+CH,Switzerland,Western Europe,Low
+NL,Netherlands,Western Europe,Low
+EG,Egypt,Africa,Medium
+IQ,Iraq,Middle East,High
+BD,Bangladesh,Asia,Medium
+CA,Canada,North America,Low
+DK,Denmark,Western Europe,Low
+PT,Portugal,Western Europe,Low
+AE,United Arab Emirates,Middle East,Low
+AU,Australia,Oceania,Low
+DK,Denmark,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+IL,Israel,Middle East,Medium
+TZ,Tanzania,Africa,Medium
+BG,Bulgaria,Eastern Europe,Medium
+TH,Thailand,Asia,Medium
+BG,Bulgaria,Eastern Europe,Medium
+GH,Ghana,Africa,Medium
+AF,Afghanistan,Middle East,High
+CZ,Czech Republic,Eastern Europe,Low
+AU,Australia,Oceania,Low
+BR,Brazil,South America,Medium
+IT,Italy,Western Europe,Low
+GH,Ghana,Africa,Medium
+DE,Germany,Western Europe,Low
+IL,Israel,Middle East,Medium
+IL,Israel,Middle East,Medium
+DE,Germany,Western Europe,Low
+VE,Venezuela,South America,High
+IN,India,Asia,Medium
+JP,Japan,Asia,Low
+AF,Afghanistan,Middle East,High
+ET,Ethiopia,Africa,High
+EC,Ecuador,South America,Medium
+RO,Romania,Eastern Europe,Medium
+PH,Philippines,Asia,Medium
+CO,Colombia,South America,Medium
+GH,Ghana,Africa,Medium
+DE,Germany,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+SY,Syria,Middle East,High
+ID,Indonesia,Asia,Medium
+NZ,New Zealand,Oceania,Low
+AU,Australia,Oceania,Low
+GB,United Kingdom,Western Europe,Low
+FI,Finland,Western Europe,Low
+RS,Serbia,Eastern Europe,Medium
+TZ,Tanzania,Africa,Medium
+PL,Poland,Eastern Europe,Low
+IT,Italy,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+CH,Switzerland,Western Europe,Low
+KE,Kenya,Africa,Medium
+TH,Thailand,Asia,Medium
+FI,Finland,Western Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+RS,Serbia,Eastern Europe,Medium
+BE,Belgium,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+GB,United Kingdom,Western Europe,Low
+VE,Venezuela,South America,High
+ZA,South Africa,Africa,Medium
+CA,Canada,North America,Low
+PE,Peru,South America,Medium
+AF,Afghanistan,Middle East,High
+MA,Morocco,Africa,Medium
+GB,United Kingdom,Western Europe,Low
+IT,Italy,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+BG,Bulgaria,Eastern Europe,Medium
+EC,Ecuador,South America,Medium
+NO,Norway,Western Europe,Low
+ID,Indonesia,Asia,Medium
+MY,Malaysia,Asia,Medium
+KR,South Korea,Asia,Low
+AF,Afghanistan,Middle East,High
+CA,Canada,North America,Low
+TH,Thailand,Asia,Medium
+CZ,Czech Republic,Eastern Europe,Low
+IL,Israel,Middle East,Medium
+NG,Nigeria,Africa,High
+ET,Ethiopia,Africa,High
+GB,United Kingdom,Western Europe,Low
+MY,Malaysia,Asia,Medium
+IN,India,Asia,Medium
+MA,Morocco,Africa,Medium
+MX,Mexico,North America,Medium
+NG,Nigeria,Africa,High
+IL,Israel,Middle East,Medium
+DK,Denmark,Western Europe,Low
+IL,Israel,Middle East,Medium
+JP,Japan,Asia,Low
+DE,Germany,Western Europe,Low
+AE,United Arab Emirates,Middle East,Low
+GB,United Kingdom,Western Europe,Low
+CO,Colombia,South America,Medium
+FR,France,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+HU,Hungary,Eastern Europe,Low
+CH,Switzerland,Western Europe,Low
+TZ,Tanzania,Africa,Medium
+UA,Ukraine,Eastern Europe,Medium
+ZA,South Africa,Africa,Medium
+HR,Croatia,Eastern Europe,Low
+NZ,New Zealand,Oceania,Low
+JP,Japan,Asia,Low
+SK,Slovakia,Eastern Europe,Low
+SE,Sweden,Western Europe,Low
+HU,Hungary,Eastern Europe,Low
+IT,Italy,Western Europe,Low
+EG,Egypt,Africa,Medium
+SG,Singapore,Asia,Low
+IQ,Iraq,Middle East,High
+KR,South Korea,Asia,Low
+KR,South Korea,Asia,Low
+SY,Syria,Middle East,High
+KE,Kenya,Africa,Medium
+AR,Argentina,South America,Medium
+TH,Thailand,Asia,Medium
+IT,Italy,Western Europe,Low
+PL,Poland,Eastern Europe,Low
+DE,Germany,Western Europe,Low
+KR,South Korea,Asia,Low
+PH,Philippines,Asia,Medium
+NG,Nigeria,Africa,High
+AR,Argentina,South America,Medium
+CL,Chile,South America,Low
+RS,Serbia,Eastern Europe,Medium
+NL,Netherlands,Western Europe,Low
+IT,Italy,Western Europe,Low
+MX,Mexico,North America,Medium
+PE,Peru,South America,Medium
+UA,Ukraine,Eastern Europe,Medium
+SY,Syria,Middle East,High
+KE,Kenya,Africa,Medium
+EG,Egypt,Africa,Medium
+SG,Singapore,Asia,Low
+CZ,Czech Republic,Eastern Europe,Low
+PT,Portugal,Western Europe,Low
+BG,Bulgaria,Eastern Europe,Medium
+CN,China,Asia,Medium
+RS,Serbia,Eastern Europe,Medium
+BG,Bulgaria,Eastern Europe,Medium
+NG,Nigeria,Africa,High
+BG,Bulgaria,Eastern Europe,Medium
+AF,Afghanistan,Middle East,High
+IN,India,Asia,Medium
+KE,Kenya,Africa,Medium
+PK,Pakistan,Asia,High
+RU,Russia,Eastern Europe,High
+FR,France,Western Europe,Low
+IL,Israel,Middle East,Medium
+GH,Ghana,Africa,Medium
+EG,Egypt,Africa,Medium
+CO,Colombia,South America,Medium
+ES,Spain,Western Europe,Low
+RS,Serbia,Eastern Europe,Medium
+AE,United Arab Emirates,Middle East,Low
+MY,Malaysia,Asia,Medium
+RO,Romania,Eastern Europe,Medium
+NO,Norway,Western Europe,Low
+SY,Syria,Middle East,High
+SA,Saudi Arabia,Middle East,Medium
+MY,Malaysia,Asia,Medium
+NG,Nigeria,Africa,High
+TH,Thailand,Asia,Medium
+BR,Brazil,South America,Medium
+HU,Hungary,Eastern Europe,Low
+NZ,New Zealand,Oceania,Low
+SG,Singapore,Asia,Low
+ZA,South Africa,Africa,Medium
+SG,Singapore,Asia,Low
+EC,Ecuador,South America,Medium
+MY,Malaysia,Asia,Medium
+IE,Ireland,Western Europe,Low
+ZA,South Africa,Africa,Medium
+ID,Indonesia,Asia,Medium
+JP,Japan,Asia,Low
+HU,Hungary,Eastern Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+AF,Afghanistan,Middle East,High
+JP,Japan,Asia,Low
+TH,Thailand,Asia,Medium
+IT,Italy,Western Europe,Low
+ZA,South Africa,Africa,Medium
+TZ,Tanzania,Africa,Medium
+NL,Netherlands,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+RO,Romania,Eastern Europe,Medium
+SG,Singapore,Asia,Low
+PK,Pakistan,Asia,High
+CA,Canada,North America,Low
+PT,Portugal,Western Europe,Low
+ZA,South Africa,Africa,Medium
+AF,Afghanistan,Middle East,High
+SE,Sweden,Western Europe,Low
+EC,Ecuador,South America,Medium
+RO,Romania,Eastern Europe,Medium
+FI,Finland,Western Europe,Low
+NL,Netherlands,Western Europe,Low
+TR,Turkey,Middle East,Medium
+DK,Denmark,Western Europe,Low
+ZA,South Africa,Africa,Medium
+MY,Malaysia,Asia,Medium
+IT,Italy,Western Europe,Low
+SY,Syria,Middle East,High
+PK,Pakistan,Asia,High
+DK,Denmark,Western Europe,Low
+IT,Italy,Western Europe,Low
+BR,Brazil,South America,Medium
+RU,Russia,Eastern Europe,High
+HR,Croatia,Eastern Europe,Low
+BE,Belgium,Western Europe,Low
+MX,Mexico,North America,Medium
+NZ,New Zealand,Oceania,Low
+MA,Morocco,Africa,Medium
+DK,Denmark,Western Europe,Low
+IL,Israel,Middle East,Medium
+VE,Venezuela,South America,High
+CH,Switzerland,Western Europe,Low
+GH,Ghana,Africa,Medium
+GB,United Kingdom,Western Europe,Low
+SG,Singapore,Asia,Low
+IT,Italy,Western Europe,Low
+RO,Romania,Eastern Europe,Medium
+MA,Morocco,Africa,Medium
+TR,Turkey,Middle East,Medium
+NO,Norway,Western Europe,Low
+MY,Malaysia,Asia,Medium
+GH,Ghana,Africa,Medium
+CZ,Czech Republic,Eastern Europe,Low
+CH,Switzerland,Western Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+ID,Indonesia,Asia,Medium
+CO,Colombia,South America,Medium
+GH,Ghana,Africa,Medium
+BD,Bangladesh,Asia,Medium
+IL,Israel,Middle East,Medium
+ID,Indonesia,Asia,Medium
+BE,Belgium,Western Europe,Low
+MX,Mexico,North America,Medium
+IL,Israel,Middle East,Medium
+GB,United Kingdom,Western Europe,Low
+SG,Singapore,Asia,Low
+CZ,Czech Republic,Eastern Europe,Low
+RS,Serbia,Eastern Europe,Medium
+AR,Argentina,South America,Medium
+ES,Spain,Western Europe,Low
+IE,Ireland,Western Europe,Low
+VE,Venezuela,South America,High
+IT,Italy,Western Europe,Low
+BR,Brazil,South America,Medium
+NG,Nigeria,Africa,High
+IL,Israel,Middle East,Medium
+CL,Chile,South America,Low
+PT,Portugal,Western Europe,Low
+SY,Syria,Middle East,High
+VN,Vietnam,Asia,Medium
+RU,Russia,Eastern Europe,High
+PE,Peru,South America,Medium
+NL,Netherlands,Western Europe,Low
+PH,Philippines,Asia,Medium
+BD,Bangladesh,Asia,Medium
+BR,Brazil,South America,Medium
+EG,Egypt,Africa,Medium
+SK,Slovakia,Eastern Europe,Low
+IL,Israel,Middle East,Medium
+UA,Ukraine,Eastern Europe,Medium
+GB,United Kingdom,Western Europe,Low
+RS,Serbia,Eastern Europe,Medium
+TH,Thailand,Asia,Medium
+VN,Vietnam,Asia,Medium
+DK,Denmark,Western Europe,Low
+CN,China,Asia,Medium
+EC,Ecuador,South America,Medium
+CO,Colombia,South America,Medium
+DE,Germany,Western Europe,Low
+FI,Finland,Western Europe,Low
+MA,Morocco,Africa,Medium
+PT,Portugal,Western Europe,Low
+AU,Australia,Oceania,Low
+RU,Russia,Eastern Europe,High
+RO,Romania,Eastern Europe,Medium
+CO,Colombia,South America,Medium
+FR,France,Western Europe,Low
+MY,Malaysia,Asia,Medium
+US,United States,North America,Low
+IQ,Iraq,Middle East,High
+MX,Mexico,North America,Medium
+DK,Denmark,Western Europe,Low
+SY,Syria,Middle East,High
+CL,Chile,South America,Low
+ET,Ethiopia,Africa,High
+ID,Indonesia,Asia,Medium
+SK,Slovakia,Eastern Europe,Low
+NG,Nigeria,Africa,High
+BG,Bulgaria,Eastern Europe,Medium
+DK,Denmark,Western Europe,Low
+ID,Indonesia,Asia,Medium
+AF,Afghanistan,Middle East,High
+PL,Poland,Eastern Europe,Low
+CO,Colombia,South America,Medium
+NL,Netherlands,Western Europe,Low
+EG,Egypt,Africa,Medium
+HR,Croatia,Eastern Europe,Low
+AF,Afghanistan,Middle East,High
+IL,Israel,Middle East,Medium
+SE,Sweden,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+CN,China,Asia,Medium
+SY,Syria,Middle East,High
+AU,Australia,Oceania,Low
+PK,Pakistan,Asia,High
+ID,Indonesia,Asia,Medium
+DE,Germany,Western Europe,Low
+PL,Poland,Eastern Europe,Low
+NL,Netherlands,Western Europe,Low
+HR,Croatia,Eastern Europe,Low
+AF,Afghanistan,Middle East,High
+SA,Saudi Arabia,Middle East,Medium
+AU,Australia,Oceania,Low
+IQ,Iraq,Middle East,High
+ZA,South Africa,Africa,Medium
+RO,Romania,Eastern Europe,Medium
+AE,United Arab Emirates,Middle East,Low
+KR,South Korea,Asia,Low
+VN,Vietnam,Asia,Medium
+GH,Ghana,Africa,Medium
+US,United States,North America,Low
+IL,Israel,Middle East,Medium
+CL,Chile,South America,Low
+CO,Colombia,South America,Medium
+JP,Japan,Asia,Low
+CO,Colombia,South America,Medium
+SY,Syria,Middle East,High
+VE,Venezuela,South America,High
+NO,Norway,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+ET,Ethiopia,Africa,High
+NO,Norway,Western Europe,Low
+ES,Spain,Western Europe,Low
+IQ,Iraq,Middle East,High
+TH,Thailand,Asia,Medium
+MY,Malaysia,Asia,Medium
+SG,Singapore,Asia,Low
+DK,Denmark,Western Europe,Low
+SE,Sweden,Western Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+IE,Ireland,Western Europe,Low
+VE,Venezuela,South America,High
+PK,Pakistan,Asia,High
+ZA,South Africa,Africa,Medium
+BE,Belgium,Western Europe,Low
+AT,Austria,Western Europe,Low
+MX,Mexico,North America,Medium
+DE,Germany,Western Europe,Low
+GH,Ghana,Africa,Medium
+ET,Ethiopia,Africa,High
+ET,Ethiopia,Africa,High
+PL,Poland,Eastern Europe,Low
+CH,Switzerland,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+SA,Saudi Arabia,Middle East,Medium
+ES,Spain,Western Europe,Low
+IT,Italy,Western Europe,Low
+NG,Nigeria,Africa,High
+JP,Japan,Asia,Low
+CH,Switzerland,Western Europe,Low
+CN,China,Asia,Medium
+VN,Vietnam,Asia,Medium
+IT,Italy,Western Europe,Low
+HU,Hungary,Eastern Europe,Low
+HR,Croatia,Eastern Europe,Low
+GH,Ghana,Africa,Medium
+CN,China,Asia,Medium
+IL,Israel,Middle East,Medium
+HR,Croatia,Eastern Europe,Low
+MY,Malaysia,Asia,Medium
+BG,Bulgaria,Eastern Europe,Medium
+CN,China,Asia,Medium
+IL,Israel,Middle East,Medium
+IQ,Iraq,Middle East,High
+EG,Egypt,Africa,Medium
+HR,Croatia,Eastern Europe,Low
+HR,Croatia,Eastern Europe,Low
+TH,Thailand,Asia,Medium
+PK,Pakistan,Asia,High
+MY,Malaysia,Asia,Medium
+NZ,New Zealand,Oceania,Low
+SK,Slovakia,Eastern Europe,Low

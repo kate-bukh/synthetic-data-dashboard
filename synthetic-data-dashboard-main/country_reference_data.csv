@@ -1,0 +1,65 @@
+countrycode,countryname,region,risk_rating
+DE,Germany,Western Europe,Low
+UA,Ukraine,Eastern Europe,Medium
+PL,Poland,Eastern Europe,Low
+FR,France,Western Europe,Low
+GB,United Kingdom,Western Europe,Low
+US,United States,North America,Low
+RU,Russia,Eastern Europe,High
+CN,China,Asia,Medium
+BR,Brazil,South America,Medium
+NG,Nigeria,Africa,High
+ES,Spain,Western Europe,Low
+IT,Italy,Western Europe,Low
+NL,Netherlands,Western Europe,Low
+BE,Belgium,Western Europe,Low
+AT,Austria,Western Europe,Low
+CH,Switzerland,Western Europe,Low
+PT,Portugal,Western Europe,Low
+IE,Ireland,Western Europe,Low
+DK,Denmark,Western Europe,Low
+SE,Sweden,Western Europe,Low
+NO,Norway,Western Europe,Low
+FI,Finland,Western Europe,Low
+CZ,Czech Republic,Eastern Europe,Low
+HU,Hungary,Eastern Europe,Low
+RO,Romania,Eastern Europe,Medium
+BG,Bulgaria,Eastern Europe,Medium
+SK,Slovakia,Eastern Europe,Low
+HR,Croatia,Eastern Europe,Low
+RS,Serbia,Eastern Europe,Medium
+CA,Canada,North America,Low
+MX,Mexico,North America,Medium
+JP,Japan,Asia,Low
+KR,South Korea,Asia,Low
+IN,India,Asia,Medium
+SG,Singapore,Asia,Low
+MY,Malaysia,Asia,Medium
+TH,Thailand,Asia,Medium
+VN,Vietnam,Asia,Medium
+ID,Indonesia,Asia,Medium
+PH,Philippines,Asia,Medium
+PK,Pakistan,Asia,High
+BD,Bangladesh,Asia,Medium
+AR,Argentina,South America,Medium
+CL,Chile,South America,Low
+CO,Colombia,South America,Medium
+PE,Peru,South America,Medium
+VE,Venezuela,South America,High
+EC,Ecuador,South America,Medium
+ZA,South Africa,Africa,Medium
+EG,Egypt,Africa,Medium
+KE,Kenya,Africa,Medium
+MA,Morocco,Africa,Medium
+GH,Ghana,Africa,Medium
+ET,Ethiopia,Africa,High
+TZ,Tanzania,Africa,Medium
+AE,United Arab Emirates,Middle East,Low
+SA,Saudi Arabia,Middle East,Medium
+IL,Israel,Middle East,Medium
+TR,Turkey,Middle East,Medium
+IQ,Iraq,Middle East,High
+SY,Syria,Middle East,High
+AF,Afghanistan,Middle East,High
+AU,Australia,Oceania,Low
+NZ,New Zealand,Oceania,Low

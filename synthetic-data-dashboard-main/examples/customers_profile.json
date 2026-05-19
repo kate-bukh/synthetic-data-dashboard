@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "file_type": "csv",
+    "sheet_name": null,
+    "row_count": 12,
+    "column_count": 6
+  },
+  "privacy": {
+    "raw_values_allowed": false,
+    "contains_pii": true
+  },
+  "columns": [
+    {
+      "name": "customer_id",
+      "physical_type": "integer",
+      "semantic_type": "identifier",
+      "pii": false,
+      "nullable": false,
+      "unique_like": true,
+      "statistics": {
+        "null_rate": 0.0,
+        "distinct_count": 12,
+        "min": 1,
+        "max": 12,
+        "integer_only": true
+      },
+      "generation_hint": {
+        "strategy": "numeric_distribution"
+      }
+    },
+    {
+      "name": "email",
+      "physical_type": "string",
+      "semantic_type": "email",
+      "pii": true,
+      "nullable": false,
+      "unique_like": true,
+      "statistics": {
+        "null_rate": 0.0,
+        "distinct_count": 12,
+        "min_length": 23,
+        "max_length": 24,
+        "avg_length": 23.25
+      },
+      "generation_hint": {
+        "strategy": "faker",
+        "provider": "email"
+      }
+    },
+    {
+      "name": "signup_date",
+      "physical_type": "date",
+      "semantic_type": "date",
+      "pii": false,
+      "nullable": false,
+      "unique_like": false,
+      "statistics": {
+        "null_rate": 0.0,
+        "min": "2024-01-04",
+        "max": "2024-04-30",
+        "granularity": "day"
+      },
+      "generation_hint": {
+        "strategy": "date_range"
+      }
+    },
+    {
+      "name": "region",
+      "physical_type": "category",
+      "semantic_type": "unknown",
+      "pii": false,
+      "nullable": false,
+      "unique_like": false,
+      "statistics": {
+        "null_rate": 0.0,
+        "distinct_count": 3,
+        "frequency_proportions": [0.5, 0.3333, 0.1667]
+      },
+      "generation_hint": {
+        "strategy": "generic_category"
+      }
+    },
+    {
+      "name": "total_spend",
+      "physical_type": "float",
+      "semantic_type": "currency",
+      "pii": false,
+      "nullable": false,
+      "unique_like": false,
+      "statistics": {
+        "null_rate": 0.0,
+        "distinct_count": 12,
+        "min": 19.99,
+        "max": 920.5,
+        "mean": 286.42,
+        "standard_deviation": 258.2,
+        "quartiles": [85.63, 195.0, 398.0]
+      },
+      "generation_hint": {
+        "strategy": "numeric_distribution"
+      }
+    },
+    {
+      "name": "is_active",
+      "physical_type": "boolean",
+      "semantic_type": "unknown",
+      "pii": false,
+      "nullable": false,
+      "unique_like": false,
+      "statistics": {
+        "null_rate": 0.0,
+        "true_rate": 0.75,
+        "false_rate": 0.25
+      },
+      "generation_hint": {
+        "strategy": "boolean_rate"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+customer_id,email,signup_date,region,total_spend,is_active
+1,customer01@example.test,2024-01-04,north,120.50,true
+2,customer02@example.test,2024-01-11,south,49.99,true
+3,customer03@example.test,2024-01-18,north,300.00,false
+4,customer04@example.test,2024-02-02,west,920.50,true
+5,customer05@example.test,2024-02-14,south,75.25,true
+6,customer06@example.test,2024-02-28,north,210.00,false
+7,customer07@example.test,2024-03-09,north,19.99,true
+8,customer08@example.test,2024-03-21,west,450.75,true
+9,customer09@example.test,2024-03-29,south,180.00,true
+10,customer10@example.test,2024-04-06,north,640.10,false
+11,customer11@example.test,2024-04-18,north,89.95,true
+12,customer12@example.test,2024-04-30,south,380.00,true
